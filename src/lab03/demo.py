@@ -1,4 +1,4 @@
-from src.lab02.collection import ProductCatalog
+from src.lab02.collections import ProductCatalog
 from src.lab03.base import Product
 from src.lab03.models import DigitalProduct, Service, Accessory
 

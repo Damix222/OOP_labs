@@ -1,5 +1,5 @@
 from src.lib.model import Product
-from src.lab02.collection import ProductCatalog
+from src.lab02.collections import ProductCatalog
 
 
 def main():

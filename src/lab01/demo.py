@@ -1,4 +1,4 @@
-from model import Product
+from src.lab01.model import Product
 
 
 def main():
